@@ -1,0 +1,13 @@
+<section class="row">
+  <!-- y acá idicamos que la data newCharacter se emite desde el hijo y lo recibimos en el padre, esta es enviada como parametro en el metodo guardarPersonaje -->
+  <!-- aclaración siempre que enviemos algo de un hijo a un padre solo puede ser de un solo tipo, algo pequeño y especifico -->
+  <!-- claramente el (click) esta pasando en el hijo, cuando esto suceda se va enviar una señal aca con al funcion que esta enviando un dato al padre ene ste caso (newCharacter) -->
+  <div class="col-12 col-sm-6">
+    <characterform (newCharacter)="dragonballService.guardarPersonaje($event)"/>
+  </div>
+  <div class="col-12 col-sm-6">
+    <h3>Personajes de DragonBall Super</h3>
+      <characterlist [Characters]="dragonballService.characters()" [Titulo]="'Lista Personajes DragonBall'"/>
+  </div>
+
+</section>

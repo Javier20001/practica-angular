@@ -1,0 +1,24 @@
+<section class="form">
+  <h3>Agregar a: {{name()}}</h3>
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Nombre del personaje"
+      [value]="name()"
+      (change)="name.set(texName.value)"
+      (input)="name.set(texName.value)"
+      #texName
+    />
+
+    <input
+      type="number"
+      class="form-control"
+      placeholder="Poderdel personaje"
+      [value]="power()"
+      (change)="power.set(+texNumber.value)"
+      #texNumber
+    />
+
+    <!-- acá llamamos al metodo del hijo claramente -->
+    <button (click)="guardarPersonaje()" class="btn btn-primary">Agregar Personaje</button>
+</section>

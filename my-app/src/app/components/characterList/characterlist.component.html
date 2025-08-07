@@ -1,0 +1,14 @@
+<section>
+  <div class="col-12 col-sm-6">
+    <h3>{{Titulo()}}</h3>
+    @for( character of Characters(); track character.id) {
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">{{ character.name }}</h5>
+          <p class="card-text">nombre: {{ character.name }}</p>
+          <p class="card-text">poder: {{ character.power }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</section>
